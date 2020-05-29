@@ -20,3 +20,6 @@ Instead of a database, it is possible to load a trained model. But it is not pos
 <p align="center"> 
 <img src="https://raw.githubusercontent.com/user0706/Mixer/master/ignore/ProcessFlowing.png"/>
 </p>
+
+### Requirements
+The Mixer was created in the Python 3.6.0 programming language. The GUI was created in QtDesigner and PyQt5 v.5.14.2.
