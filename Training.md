@@ -4,3 +4,6 @@ By combining filter options, it is possible to see how filters affect the reliab
 If someone wants, non-advanced algorithms can be relatively easily replaced by advanced ones, by modifying certain parts of the source code.
 
 ### Training graph
+<p align="center"> 
+<img src="https://raw.githubusercontent.com/user0706/Mixer/master/ignore/Training%20graph.png"/>
+</p>
