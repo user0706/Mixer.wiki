@@ -43,8 +43,8 @@ In case you need to return to the initial settings, the Default button is locate
 |Sentence|Label  |
 |--|--|
 | Hello | Neutral |
-| Hello. I'm so glad you called me. | Positiv|
-| Yes, but not to me.| Negativ|
+| Hello. I'm so glad you called me. | Positive|
+| Yes, but not to me.| Negative|
 
 > The dataset should be headerless.
 
